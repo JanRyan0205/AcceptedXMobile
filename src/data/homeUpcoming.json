@@ -1,0 +1,4 @@
+[
+  { "id": "home-1", "title": "Weekly Check‑in", "startTime": "09:00", "endTime": "09:30", "mentorName": "Alice Johnson", "meetingUrl": "https://zoom.us/j/555111222" },
+  { "id": "home-2", "title": "Time Management", "startTime": "15:00", "endTime": "16:00", "mentorName": "Ryan Carter", "meetingUrl": "https://zoom.us/j/555333444" }
+]

@@ -1,0 +1,29 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "title": "Add new flow in dashboard",
+      "date": "2022-01-14",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "2",
+      "title": "Meeting with enver team",
+      "date": "2022-01-14",
+      "startTime": "11:10",
+      "endTime": "12:00",
+      "color": "#4f46e5",
+      "attendees": 2
+    },
+    {
+      "id": "3",
+      "title": "Add new flow in dashboard",
+      "date": "2022-01-14",
+      "startTime": "12:30",
+      "endTime": "13:30",
+      "color": "#3b82f6"
+    }
+  ]
+}

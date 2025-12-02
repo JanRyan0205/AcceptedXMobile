@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm start)",
+      "Bash(npx expo start --port 8082)",
+      "Bash(npx expo start:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(npm install:*)",
+      "Bash(npx expo install:*)",
+      "Bash(mkdir:*)",
+      "Bash(xcopy:*)",
+      "Bash(npm start -- --clear)",
+      "Bash(find:*)",
+      "Bash(cmd /c \"taskkill /F /PID 17896\")",
+      "Bash(dir /B *.md)",
+      "Bash(cat:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

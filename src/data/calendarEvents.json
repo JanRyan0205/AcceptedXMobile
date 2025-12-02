@@ -1,0 +1,22 @@
+[
+  { "id": "1",  "title": "College Application Review", "date": "2025-10-29", "startTime": "09:00", "endTime": "10:00", "color": "#fbbf24", "createdBy": "counselor", "description": "Review essays and requirements" },
+  { "id": "2",  "title": "Career Guidance Session",     "date": "2025-10-29", "startTime": "11:10", "endTime": "12:00", "color": "#4f46e5", "createdBy": "mentor",    "attendees": 2, "description": "Discuss career paths and industries" },
+  { "id": "3",  "title": "SAT Prep Strategy",            "date": "2025-10-29", "startTime": "12:30", "endTime": "13:30", "color": "#3b82f6", "createdBy": "counselor", "description": "Plan SAT preparation schedule" },
+  { "id": "4",  "title": "Essay Writing Workshop",       "date": "2025-10-29", "startTime": "14:00", "endTime": "15:00", "color": "#10b981", "createdBy": "counselor", "description": "Personal statement tips" },
+  { "id": "5",  "title": "University Selection Meeting", "date": "2025-10-30", "startTime": "10:00", "endTime": "11:00", "color": "#ec4899", "createdBy": "counselor", "description": "Shortlist universities" },
+  { "id": "6",  "title": "Mock Interview Practice",      "date": "2025-10-30", "startTime": "13:00", "endTime": "14:30", "color": "#8b5cf6", "createdBy": "mentor",    "attendees": 1, "description": "Admissions interview practice" },
+  { "id": "7",  "title": "Financial Aid Planning",       "date": "2025-10-31", "startTime": "09:30", "endTime": "10:30", "color": "#f97316", "createdBy": "counselor", "description": "FAFSA and scholarships" },
+  { "id": "8",  "title": "Study Skills Workshop",        "date": "2025-10-31", "startTime": "15:00", "endTime": "16:00", "color": "#06b6d4", "createdBy": "mentor",    "description": "Time management and study systems" },
+  { "id": "9",  "title": "Campus Tour Planning",         "date": "2025-11-01", "startTime": "11:00", "endTime": "12:00", "color": "#fbbf24", "createdBy": "counselor", "attendees": 3, "description": "Virtual and in-person visits" },
+  { "id": "10", "title": "Extracurricular Review",       "date": "2025-11-01", "startTime": "14:00", "endTime": "15:00", "color": "#4f46e5", "createdBy": "mentor",    "description": "Strengthen activity list" },
+  { "id": "11", "title": "ACT Workshop",                 "date": "2025-11-02", "startTime": "09:00", "endTime": "10:30", "color": "#3b82f6", "createdBy": "counselor", "description": "Strategies and practice" },
+  { "id": "12", "title": "Resume Building",              "date": "2025-11-02", "startTime": "14:00", "endTime": "15:00", "color": "#10b981", "createdBy": "mentor",    "attendees": 1, "description": "Application resume drafting" },
+  { "id": "13", "title": "Common App Review",            "date": "2025-11-03", "startTime": "10:00", "endTime": "11:30", "color": "#fbbf24", "createdBy": "counselor", "description": "Finalize submission" },
+  { "id": "14", "title": "Scholarship Strategy",         "date": "2025-11-03", "startTime": "13:00", "endTime": "14:00", "color": "#ec4899", "createdBy": "counselor", "description": "Identify programs" },
+  { "id": "15", "title": "Major Exploration",            "date": "2025-11-04", "startTime": "09:30", "endTime": "10:30", "color": "#8b5cf6", "createdBy": "mentor",    "attendees": 2, "description": "Match interests to majors" },
+  { "id": "16", "title": "Recommendation Prep",          "date": "2025-11-04", "startTime": "11:00", "endTime": "12:00", "color": "#06b6d4", "createdBy": "counselor", "description": "Materials for recommenders" },
+  { "id": "17", "title": "Time Management",              "date": "2025-11-04", "startTime": "15:00", "endTime": "16:00", "color": "#f97316", "createdBy": "mentor",    "description": "Weekly planning system" },
+  { "id": "18", "title": "Personal Statement Review",    "date": "2025-11-05", "startTime": "10:00", "endTime": "11:30", "color": "#4f46e5", "createdBy": "counselor", "description": "Draft edits" },
+  { "id": "19", "title": "College Visit Debrief",        "date": "2025-11-05", "startTime": "13:30", "endTime": "14:30", "color": "#10b981", "createdBy": "mentor",    "attendees": 1, "description": "Reflect on campus fit" },
+  { "id": "20", "title": "Deadline Planning",            "date": "2025-11-06", "startTime": "09:00", "endTime": "10:00", "color": "#fbbf24", "createdBy": "counselor", "description": "Milestones and reminders" }
+]
