@@ -1,7 +1,7 @@
 // API service for mobile app - adapted from web version
 import axios, { AxiosInstance, AxiosRequestConfig, AxiosResponse, AxiosError } from 'axios';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import API_CONFIG from '../config/api.config';
+import API_CONFIG from './api.config';
 
 // API Base URL
 const API_BASE_URL = API_CONFIG.BASE_URL;

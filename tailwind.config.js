@@ -11,6 +11,8 @@ module.exports = {
     extend: {
       fontFamily: {
         sans: ['SF Pro Display', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+        tiempos: ['Tiempos Headline', 'sans-serif'],
+        sf: ['SF Pro Display', 'sans-serif'],
       },
     },
   },

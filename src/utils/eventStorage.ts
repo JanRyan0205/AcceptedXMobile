@@ -1,8 +1,8 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
 // Import dummy data (works if resolveJsonModule is enabled; otherwise use require below)
-import seeded from "@/data/calendarEvents.json";
-// const seeded: any[] = require("../data/calendarEvents.json"); // alternative
+import seeded from "@/mockData/calendarEvents.json";
+// const seeded: any[] = require("../mockData/calendarEvents.json"); // alternative
 
 export type Event = {
   id: string;

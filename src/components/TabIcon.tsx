@@ -1,7 +1,7 @@
  import React from 'react';
 import Svg, { Path } from 'react-native-svg';
 
-type IconName = 'Home' | 'Gauge' | 'PencilLine' | 'CalendarFold' | 'Calendar' | 'Library';
+export type IconName = 'Home' | 'Gauge' | 'PencilLine' | 'CalendarFold' | 'Calendar' | 'Library' | 'User';
 
 interface TabIconProps {
   name: IconName;
@@ -66,6 +66,18 @@ export const TabIcon: React.FC<TabIconProps> = ({ name, color, size = 24 }) => {
           <Svg width={size} height={size} viewBox="0 0 24 24" fill="none">
             <Path
               d="M4 19.5V4.5C4 4.10218 4.15804 3.72064 4.43934 3.43934C4.72064 3.15804 5.10218 3 5.5 3H9.5C9.89782 3 10.2794 3.15804 10.5607 3.43934C10.842 3.72064 11 4.10218 11 4.5V19.5M4 19.5C4 19.8978 4.15804 20.2794 4.43934 20.5607C4.72064 20.842 5.10218 21 5.5 21H18.5C18.8978 21 19.2794 20.842 19.5607 20.5607C19.842 20.2794 20 19.8978 20 19.5V9.5C20 9.10218 19.842 8.72064 19.5607 8.43934C19.2794 8.15804 18.8978 8 18.5 8H11M4 19.5C4 19.1022 4.15804 18.7206 4.43934 18.4393C4.72064 18.158 5.10218 18 5.5 18H11"
+              stroke={color}
+              strokeWidth="1.8"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </Svg>
+        );
+      case 'User':
+        return (
+          <Svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+            <Path
+              d="M20 21V19C20 17.9391 19.5786 16.9217 18.8284 16.1716C18.0783 15.4214 17.0609 15 16 15H8C6.93913 15 5.92172 15.4214 5.17157 16.1716C4.42143 16.9217 4 17.9391 4 19V21M16 7C16 9.20914 14.2091 11 12 11C9.79086 11 8 9.20914 8 7C8 4.79086 9.79086 3 12 3C14.2091 3 16 4.79086 16 7Z"
               stroke={color}
               strokeWidth="1.8"
               strokeLinecap="round"

@@ -1,6 +1,6 @@
 import { Tabs } from "expo-router";
-import { TAB_SCREENS, TAB_CONFIG } from "@/navigation/tabConfig";
-import { TabIcon } from "@/components/TabIcon";
+import { TAB_SCREENS, TAB_CONFIG } from "@/routes/tabConfig-core";
+import { TabIcon } from "@/components/navigation/TabIcon";
 
 export default function TabsLayout() {
   return (
@@ -15,6 +15,19 @@ export default function TabsLayout() {
           }}
         />
       ))}
+      {/* Hide unused tabs */}
+      <Tabs.Screen
+        name="homev2"
+        options={{
+          href: null,
+        }}
+      />
+      <Tabs.Screen
+        name="calendar"
+        options={{
+          href: null,
+        }}
+      />
     </Tabs>
   );
 }

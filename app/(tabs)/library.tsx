@@ -1,3 +1,3 @@
-import LibraryScreen from "@/features/library/LibraryScreen";
+import LibraryScreen from "@/pages/library/LibraryScreen";
 
 export default LibraryScreen;

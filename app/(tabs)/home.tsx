@@ -1,3 +1,3 @@
-import HomeV2Screen from "@/features/homev2/HomeV2Screen";
+import HomeScreen from "@/pages/home/HomeScreen";
 
-export default HomeV2Screen;
+export default HomeScreen;

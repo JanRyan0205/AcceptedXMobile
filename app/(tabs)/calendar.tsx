@@ -1,3 +1,3 @@
-import CalendarScreen from "@/features/calendar/CalendarScreen";
+import CalendarScreen from "@/pages/calendar/CalendarScreen";
 
 export default CalendarScreen;
